@@ -1,0 +1,19 @@
+@import url("https://unpkg.com/leaflet/dist/leaflet.css");
+@import "leaflet/dist/leaflet.css";
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+
